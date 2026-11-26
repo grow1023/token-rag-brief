@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "profile": "public-full",
+  "intent": {
+    "visibility": "public",
+    "images": "required",
+    "languages": [
+      "en",
+      "ko",
+      "ja",
+      "zh"
+    ],
+    "release": "not_requested",
+    "description": "One-page Korean explainer of the NAVER D2 talk on RAG without wasted tokens. Redrawn charts, a tooltip on each term, one offline HTML file. Independent commentary, not a NAVER document.",
+    "homepage": "https://grow1023.github.io/token-rag-brief/",
+    "topics": [
+      "context-engineering",
+      "data-visualization",
+      "explainer",
+      "korean",
+      "llm",
+      "prompt-caching",
+      "rag",
+      "token-cost"
+    ]
+  },
+  "approvals": {
+    "images": true,
+    "publish": false,
+    "release": false
+  },
+  "local": {
+    "artifacts": "complete",
+    "version": "pending"
+  },
+  "remote": {
+    "push": "pending",
+    "metadata": "pending",
+    "tag": "not_requested",
+    "release": "not_requested",
+    "verification": "pending"
+  },
+  "result": "incomplete"
+}

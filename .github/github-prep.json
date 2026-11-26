@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "repoType": "docs",
+  "mode": "baseline",
+  "baselineCommit": null,
+  "reviewedHead": null,
+  "references": [
+    {
+      "repo": "harvardnlp/annotated-transformer",
+      "commit": "debc9fd747bb2123160a98046ad1c2d4da44a567",
+      "inspected": [
+        "README.md",
+        "Makefile"
+      ],
+      "adopted": [
+        "The README states how the page is made from a source file and gives the build commands. token-rag-brief keeps the text in src/, and its README gives the build command and the check command."
+      ],
+      "rejected": [
+        "The built file is a build artifact that is not committed. token-rag-brief commits index.html, because a reader must open the page without Python. The gate rebuilds the page and compares the SHA-256 hash, so the committed page cannot drift from its source.",
+        "One Makefile target uses an absolute path on the machine of the author. The token-rag-brief scripts resolve each path from the script location."
+      ]
+    },
+    {
+      "repo": "dair-ai/Prompt-Engineering-Guide",
+      "commit": "57673726396dd94acb23bdb1e67f27c78ee85a8e",
+      "inspected": [
+        "README.md"
+      ],
+      "adopted": [
+        "The README says what the guide is before any setup step. The token-rag-brief README starts with one summary sentence and a real screenshot of the page."
+      ],
+      "rejected": [
+        "A sponsor banner, course promotion, and popularity figures in the README. token-rag-brief states no popularity claim and has no promotion."
+      ]
+    }
+  ],
+  "reproducibility": {
+    "prerequisites": [
+      "A web browser",
+      "Python 3",
+      "bash",
+      "git"
+    ],
+    "install": {
+      "command": "git clone https://github.com/grow1023/token-rag-brief.git",
+      "status": "unverified",
+      "evidence": "",
+      "reason": "The public repository does not exist before the first push. A clone of the local repository built the page and passed the gate with TRB_SKIP_CANON=1: nine checks passed and two were skipped."
+    },
+    "test": {
+      "command": "bash gates/verify_token_rag_brief.sh",
+      "status": "verified",
+      "evidence": "Exit code 0 with eleven PASS lines. Platform: macOS, bash, Python 3.",
+      "reason": ""
+    }
+  },
+  "ci": {
+    "workflows": [],
+    "remote": "not-configured",
+    "runUrl": "",
+    "runSha": ""
+  },
+  "license": {
+    "status": "present",
+    "file": "LICENSE",
+    "attribution": []
+  },
+  "privacy": {
+    "gaps": []
+  },
+  "diffReview": null,
+  "readiness": {
+    "verified": [
+      "test"
+    ],
+    "unverified": [
+      "ci",
+      "reproducibility.install",
+      "Linux and Windows",
+      "browsers other than headless Chrome on macOS",
+      "print view and keyboard tab order"
+    ],
+    "blocked": []
+  }
+}

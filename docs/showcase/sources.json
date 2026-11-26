@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "evidence": [
+    {
+      "id": "ev-build-doc",
+      "path": "tools/build.py",
+      "lines": [
+        2,
+        16
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-build-charts",
+      "path": "tools/build.py",
+      "lines": [
+        33,
+        82
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-build-grades",
+      "path": "tools/build.py",
+      "lines": [
+        86,
+        91
+      ],
+      "status": "code-verified"
+    },
+    {
+      "id": "ev-build-structure",
+      "path": "tools/build.py",
+      "lines": [
+        296,
+        309
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-build-main",
+      "path": "tools/build.py",
+      "lines": [
+        334,
+        364
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-glossary-tool",
+      "path": "tools/glossary.py",
+      "lines": [
+        1,
+        8
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-glossary-data",
+      "path": "src/glossary.json",
+      "lines": [
+        1,
+        142
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "ev-numbers-tool",
+      "path": "tools/check_numbers.py",
+      "lines": [
+        2,
+        10
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-gate",
+      "path": "gates/verify_token_rag_brief.sh",
+      "lines": [
+        1,
+        271
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-gate-skip",
+      "path": "gates/verify_token_rag_brief.sh",
+      "lines": [
+        7,
+        9
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-gate-offline",
+      "path": "gates/verify_token_rag_brief.sh",
+      "lines": [
+        120,
+        142
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-gate-private",
+      "path": "gates/verify_token_rag_brief.sh",
+      "lines": [
+        188,
+        204
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-facts-note",
+      "path": "evidence/facts.md",
+      "lines": [
+        5,
+        5
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "ev-facts-grades",
+      "path": "evidence/facts.md",
+      "lines": [
+        7,
+        12
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "ev-facts-source",
+      "path": "evidence/facts.md",
+      "lines": [
+        14,
+        21
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "ev-facts-review",
+      "path": "evidence/facts.md",
+      "lines": [
+        136,
+        143
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "ev-tpl-toggle",
+      "path": "src/index.template.html",
+      "lines": [
+        10,
+        21
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-tpl-sections",
+      "path": "src/index.template.html",
+      "lines": [
+        409,
+        934
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "ev-tpl-tooltip",
+      "path": "src/index.template.html",
+      "lines": [
+        968,
+        1050
+      ],
+      "status": "execution-verified"
+    },
+    {
+      "id": "ev-license",
+      "path": "LICENSE",
+      "lines": [
+        1,
+        3
+      ],
+      "status": "documented"
+    }
+  ],
+  "claims": {
+    "figures-first": [
+      "ev-build-charts",
+      "ev-build-structure",
+      "ev-tpl-sections"
+    ],
+    "terms-explained": [
+      "ev-glossary-tool",
+      "ev-glossary-data",
+      "ev-tpl-tooltip",
+      "ev-gate"
+    ],
+    "numbers-traceable": [
+      "ev-build-grades",
+      "ev-numbers-tool",
+      "ev-facts-grades",
+      "ev-gate"
+    ],
+    "write-sources": [
+      "ev-build-doc",
+      "ev-tpl-sections",
+      "ev-glossary-data"
+    ],
+    "build-page": [
+      "ev-build-main",
+      "ev-build-charts",
+      "ev-glossary-tool",
+      "ev-gate-offline"
+    ],
+    "check-page": [
+      "ev-gate",
+      "ev-gate-skip",
+      "ev-gate-private"
+    ],
+    "read-offline": [
+      "ev-tpl-sections",
+      "ev-tpl-toggle"
+    ],
+    "edit-rebuild": [
+      "ev-build-main",
+      "ev-glossary-data"
+    ],
+    "share-one-file": [
+      "ev-gate-offline",
+      "ev-facts-note"
+    ],
+    "not-affiliated": [
+      "ev-facts-note",
+      "ev-facts-source"
+    ],
+    "korean-only": [
+      "ev-tpl-sections"
+    ],
+    "speech-values": [
+      "ev-facts-grades",
+      "ev-facts-note"
+    ],
+    "talk-scope": [
+      "ev-facts-review"
+    ],
+    "browser-scope": [
+      "ev-tpl-tooltip"
+    ],
+    "gate-local-scripts": [
+      "ev-gate-skip",
+      "ev-gate"
+    ],
+    "licence-status": [
+      "ev-license"
+    ],
+    "v-gate": [
+      "ev-gate"
+    ],
+    "v-build": [
+      "ev-build-main",
+      "ev-gate"
+    ],
+    "v-browser": [
+      "ev-tpl-tooltip",
+      "ev-tpl-toggle"
+    ],
+    "v-clone": [
+      "ev-gate-skip",
+      "ev-build-main"
+    ],
+    "v-talk-numbers": [
+      "ev-facts-grades",
+      "ev-facts-source"
+    ],
+    "quickstart": [
+      "ev-build-main",
+      "ev-gate",
+      "ev-gate-skip"
+    ]
+  }
+}
