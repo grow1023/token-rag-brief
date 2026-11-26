@@ -3,7 +3,7 @@
   "repoType": "docs",
   "mode": "baseline",
   "baselineCommit": null,
-  "reviewedHead": null,
+  "reviewedHead": "f3a2eba0297e836dbf583d1c2c8bef3dc48e60b1",
   "references": [
     {
       "repo": "harvardnlp/annotated-transformer",
